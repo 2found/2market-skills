@@ -1,0 +1,12 @@
+{
+  "name": "2market",
+  "description": "Free skills from 2market for people who build and market their own product.",
+  "owner": { "name": "2found", "email": "support@2market.app" },
+  "plugins": [
+    {
+      "name": "2market",
+      "source": "./",
+      "description": "Checks whether search engines and AI assistants can read your website, and fixes what can be fixed in its files."
+    }
+  ]
+}

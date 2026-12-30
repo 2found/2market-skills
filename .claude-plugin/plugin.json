@@ -1,0 +1,11 @@
+{
+  "name": "2market",
+  "displayName": "2market",
+  "version": "0.1.0",
+  "description": "Checks whether search engines and AI assistants can read your website, explains the result in plain words, and fixes what can be fixed in your site's files.",
+  "author": { "name": "2found", "email": "support@2market.app", "url": "https://2market.app" },
+  "homepage": "https://2market.app",
+  "repository": "https://github.com/2found/2market-skills",
+  "license": "MIT",
+  "keywords": ["seo", "aeo", "site-audit", "llms-txt", "structured-data", "website"]
+}
